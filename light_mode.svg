@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="985px" height="475px" font-size="16px">
+<style>
+@font-face { src: local('Consolas'), local('Consolas Bold'); font-family: 'ConsolasFallback'; font-display: swap; -webkit-size-adjust: 109%; size-adjust: 109%; }
+.key {fill: #953800;}
+.value {fill: #0a3069;}
+.dim {fill: #c2cfde;}
+text, tspan {white-space: pre;}
+</style>
+<rect width="985px" height="475px" fill="#f6f8fa" rx="15"/>
+<text x="15" y="30" fill="#24292f">
+<tspan x="15" y="30">        .------------------------.</tspan>
+<tspan x="15" y="50">        |  .------------------.  |</tspan>
+<tspan x="15" y="70">        |  |  &gt; _             |  |</tspan>
+<tspan x="15" y="90">        |  |                  |  |</tspan>
+<tspan x="15" y="110">        |  |   [#]      [#]   |  |</tspan>
+<tspan x="15" y="130">        |  |                  |  |</tspan>
+<tspan x="15" y="150">        |  |   \__________/   |  |</tspan>
+<tspan x="15" y="170">        |  |                  |  |</tspan>
+<tspan x="15" y="190">        |  |  build . ship .  |  |</tspan>
+<tspan x="15" y="210">        |  |  repeat_         |  |</tspan>
+<tspan x="15" y="230">        |  '------------------'  |</tspan>
+<tspan x="15" y="250">        |     _____    o  o      |</tspan>
+<tspan x="15" y="270">        '------------------------'</tspan>
+<tspan x="15" y="290">               |        |</tspan>
+<tspan x="15" y="310">          _____|________|_____</tspan>
+<tspan x="15" y="330">         /  []  []  []  []  []\</tspan>
+<tspan x="15" y="350">        /  []  []  []  []  [] \</tspan>
+<tspan x="15" y="370">       '------------------------'</tspan>
+<tspan x="15" y="390"></tspan>
+<tspan x="15" y="410">         ~ code / games / 3d ~</tspan>
+<tspan x="390" y="30" class="key">dalbonden@github</tspan>
+<tspan x="390" y="50" class="dim">---------------------------------------------------------</tspan>
+<tspan x="390" y="70">. </tspan><tspan class="key">OS</tspan>:<tspan class="dim"> ...................... </tspan><tspan class="value">Windows 11, Linux (cloud VMs)</tspan>
+<tspan x="390" y="90">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="dim"> ....................... </tspan><tspan class="value">1 year, 9 months, 5 days</tspan>
+<tspan x="390" y="110">. </tspan><tspan class="key">Host</tspan>:<tspan class="dim"> ............................ </tspan><tspan class="value">Self-taught developer</tspan>
+<tspan x="390" y="130">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="dim"> .................. </tspan><tspan class="value">Roblox . Web apps . Bots . 3D</tspan>
+<tspan x="390" y="150">. </tspan><tspan class="key">IDE</tspan>:<tspan class="dim"> ................... </tspan><tspan class="value">VS Code, Roblox Studio, Blender</tspan>
+<tspan x="390" y="190">. </tspan><tspan class="key">Languages.Programming</tspan>:<tspan class="dim"> .... </tspan><tspan class="value">Luau, Python, TypeScript, JS</tspan>
+<tspan x="390" y="210">. </tspan><tspan class="key">Languages.Computer</tspan>:<tspan class="dim"> ............... </tspan><tspan class="value">HTML, CSS, SQL, JSON</tspan>
+<tspan x="390" y="230">. </tspan><tspan class="key">Languages.Real</tspan>:<tspan class="dim"> ................................ </tspan><tspan class="value">English</tspan>
+<tspan x="390" y="270">. </tspan><tspan class="key">Hobbies.Software</tspan>:<tspan class="dim"> ........ </tspan><tspan class="value">Game Dev, Trading Bots, Tools</tspan>
+<tspan x="390" y="290">. </tspan><tspan class="key">Hobbies.Creative</tspan>:<tspan class="dim"> ............. </tspan><tspan class="value">3D Modeling, Game Design</tspan>
+<tspan x="390" y="330">- Contact </tspan><tspan class="dim">-----------------------------------------------</tspan>
+<tspan x="390" y="350">. </tspan><tspan class="key">GitHub</tspan>:<tspan class="dim"> ...................................... </tspan><tspan class="value">Dalbonden</tspan>
+<tspan x="390" y="390">- GitHub Stats </tspan><tspan class="dim">------------------------------------------</tspan>
+<tspan x="390" y="410">. </tspan><tspan class="key">Repos</tspan>:<tspan class="dim"> .................................... </tspan><tspan class="value">6 {Stars: 0}</tspan>
+<tspan x="390" y="430">. </tspan><tspan class="key">Contributions</tspan>:<tspan class="dim"> ........................ </tspan><tspan class="value">- | Followers: 0</tspan>
+<tspan x="390" y="450">. </tspan><tspan class="key">Top Language</tspan>:<tspan class="dim"> ............................... </tspan><tspan class="value">TypeScript</tspan>
+</text>
+</svg>
